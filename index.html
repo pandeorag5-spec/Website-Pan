@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>GOA SCIENCE HIGH SCHOOL</title>
+  <link rel="stylesheet" href="style ko hehe.css"/>
+  <style>
+  /* --- SEARCH BAR STYLES (NEW) --- */
+  /* 1. The Container: Creates the gradient border effect (Red and Blue) */
+  .search-wrapper {
+    background: linear-gradient(90deg, #FF0000, #0000FF); 
+    padding: 3px; 
+    border-radius: 25px; 
+    display: inline-block; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    position: absolute;
+    top: 120px;
+    right: 260px;
+    z-index: 50; 
+  }
+
+
+  .search-input {
+    width: 300px;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 22px; 
+    border: none; 
+    background: rgba(0, 0, 0, 0.5); 
+    color: #fff;
+    outline: none; 
+  }
+  
+  .search-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  /* 3. Focus Effect */
+  .search-input:focus {
+    box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.3); 
+  }
+
+  /* --- EXISTING STYLES --- */
+  .seca {
+    color: black;
+    font-
+  }
+  .seca .background {
+    background: blue;
+    z-index: 1;
+    width: 1070px;
+    height: 870px;
+    top: 2400px;
+    color: transparent;
+    position: absolute;
+  }
+  .seca .pic {
+    background-image: url(images/backgroundhome.png);
+    position: absolute;
+    z-index: 13;
+    width: 1070px;
+    height: 300px;
+    background-position: center;
+    top: 2150px;
+    background-size: 1070px;
+    box-shadow: inset 0px 0px 100px black;
+  }
+  .seca .secaaca {
+    position: absolute;
+    z-index: 13;
+    font-size: 50px;
+    top: 2480px;
+    font-weight: bold;
+    margin-left: 420px;
+    color: yellow;
+    text-shadow: 0px 0px 10px black;
+  }
+  .seca .background2 {
+    background: white;
+    z-index: 12;
+    position: absolute;
+    width: 560px;
+    height: 560px;
+    top: 2580px;
+  }
+  .seca .picz {
+    background-image: url(images/picz.png);
+    position: absolute;
+    top: 2580px;
+    left: 550px;
+    background-size: 1070px;
+    width: 520px;
+    height: 560px;
+    z-index: 11;
+    box-shadow: inset 0px 0px 100px black;
+    background-position: center;
+  }
+  .seca .lettertitle h1 {
+    z-index: 13;
+    color: blue;
+    font-weight: bold;
+    font-size: 50px;
+    position: absolute;
+    top: 2600px;
+    display: inline-block;
+    text-align: center;
+    margin-left: 40px;
+    margin: 20px;
+  }
+  .seca .letters {
+    z-index: 12;
+    color: blue ;
+    font-weight: bold;
+    position: absolute;
+    margin-right: 580px;
+    margin-left: 40px;
+    font-size: 30px;
+    text-align: center;
+    top: 2800px;
+  }
+  .eventsec h1 {
+    position: absolute;
+    z-index: 13;
+    margin-left: 470px;
+    font-size: 50px;
+    font-weight: bold;
+    color: blue;
+    top: 3330px
+  }
+  .event2 {
+    background-image: url(images/intramurals.png);
+    position: absolute;
+    z-index: 15px;
+    top: 3500px;
+    width: 520px;
+    height: 420px;
+    box-shadow: inset 0px 0px 30px black;
+    background-position: center;
+    background-size: 1070px;
+  }
+  .event2 .un {
+    margin-left: 450px;
+    margin-top: -480px;
+    padding: 490px 20px;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+  }
+  
+  .event2 .un h1 {
+    background: white;
+  padding: 10px 189px;
+  padding-bottom: 200px;
+  border-radius: 30px;
+  box-shadow: 0px 0px 100px #0200E2;
+  }
+  .event2 .Teacherdaypic {
+    background-image: url(images/teacherday.png);
+    position: absolute;
+    z-index: 16px;
+    top: 500px;
+    width: 520px;
+    height: 420px;
+    box-shadow: inset 0px 0px 30px black;
+    background-position: center;
+    background-size: 1070px;
+  }
+  .event2 .teacherday {
+    margin-left: 450px;
+    margin-top: -960px;
+    padding: 490px 20px;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+  }
+  .event2 .teacherday h1 {
+    background: white;
+padding: 10px 220px;
+padding-bottom: 150px;
+border-radius: 30px;
+z-index: 17;
+box-shadow: 0px 0px 100px #0200E2;
+  }
+  
+  .event2 .scimathpic {
+    background-image: url(images/scimath.png);
+    position: absolute;
+    top: 1000px;
+    width: 520px;
+    height: 420px;
+    box-shadow: inset 0px 0px 30px black;
+    background-position: center;
+    background-size: 640px;
+  }
+  .event2 .scimath {
+    margin-left: 450px;
+    margin-top: -960px;
+    padding: 490px 20px;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+  }
+  .event2 .scimath h1 {
+    background: white;
+    padding: 10px 230px;
+    padding-bottom: 100px;
+    border-radius: 30px;
+    z-index: 17;
+    box-shadow: 0px 0px 100px #0200E2;
+  }
+  .event2 .scimath .a6 a {
+    background: blue;
+    position: absolute;
+    margin-left: -360px;
+    border-radius: 40px;
+    box-shadow: 4px 6px 30px black;
+    padding: 20px 30px;
+    font-size: 230%;
+    top: 1400px;
+    z-index: 17;
+  }
+  .event2 .teacherday .b6 a {
+    background: blue;
+    position: absolute;
+    margin-left: -360px;
+    border-radius: 40px;
+    box-shadow: 4px 6px 30px black;
+    padding: 20px 30px;
+    font-size: 230%;
+    top: 340px;
+    z-index: 20;
+  }
+  .event2 .un .c6 a {
+    background: blue;
+    position: absolute;
+    margin-left: -360px;
+    border-radius: 40px;
+    box-shadow: 4px 6px 30px black;
+    padding: 20px 30px;
+    font-size: 230%;
+    top: 870px;
+    z-index: 20;
+  }
+  .tion .secc {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 30px;
+  }
+  .visit {
+    background: linear-gradient(120deg, #F0C509, #0927F0);
+    position: absolute;
+    z-index: 28;
+    top: 5000px;
+    padding: 102px 410px;
+    font-size: 100px;
+    font-weight: bold;
+  }
+
+  /* --- EXISTING FOOTER STYLES --- */
+  .bottomimage .colorbotom {
+    background: blue;
+    z-index: 11;
+    background-position: relative;
+    position: absolute;
+    margin-top: 1680px;
+    padding-right: 363px;
+    padding-left: 363px;
+    padding-bottom: 150px;
+    padding-top: 70px;
+    font-size: 200%;
+    font-weight: bold;
+    text-align: center;
+    display: inline-block;
+  }
+    .bottomimge .pic {
+    background-image: url(images/Forter.png);
+    background-size: 1070px;
+    width: 1070px;
+    height: 600px;
+    background-position: relative;
+    position: absolute;
+    margin-top: 1430px;
+  }
+  .bottomapplly {
+    position: absolute;
+    margin-top: 1500px;
+    background-position: relative;
+    z-index: 11;
+    background: linear-gradient(120deg, #2436FF, #FDFFBA);
+    padding: 10px 40px;
+    font-size: 180%;
+    font-weight: bold;
+    margin-left: 43%;
+    box-shadow: 3px 6px 6px black;
+  }
+  a {
+    text-decoration: none;
+  }
+a:link,
+a:visited,
+a:hover,
+a:active {
+    color: black; 
+}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="y">
+      y
+    </nav>
+    <nav class="head">GOA SCIENCE HIGH SCHOOL 
+    </nav>
+    <nav class="logo">logo
+    </nav>
+    <nav class="line">line</nav>
+    <nav class="welcome">
+      Welcome To Goa Science High School
+    </nav>
+    <nav>
+      <ul> 
+       <li class="home"><a href="index.html">Home</a></li>
+       <li><a href="events.html">Events</a></li>
+       <li><a href="about.html">About</a></li>
+       <li><a href="academics.html">Academics</a></li>
+       <li><a href="admission.html">Admission</a></li>
+       <li><a href="enroll.html">Apply Now</a></li>
+      </ul>
+    </nav>
+    <nav>
+    <h3>Welcome To Goa<br />Science HighSchool</h3>
+    </nav>
+    <nav>
+      <h5>“Learn smart, not hard your future starts here!”</h5>
+    </nav>
+  <header>
+  <section class=tion>y
+    <div class="sec">
+      Welcome To The<br />Official Website Of<br />Goa Science High School
+    </div>
+    <div class="secc">
+      An outstanding <br />secondary school for <br />7th-12th grade students.
+    </div>
+    <div class="r">l</div>
+    <div class="e"><p>"Educating The Mind <br /> Without Educating The Heart <br />is No Education At All" <br /> -Aristotle<p />
+    </div>
+    <div class="u">
+      <ul>
+        <li class="enroll"><a href="enroll.html">Enroll Now</a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="seca">Academics
+    <div class="pic">
+      pic
+    </div>
+    <div class="secaaca">
+      Academics
+    </div>
+    <div class="picz">
+    </div>
+    <div class="background">
+      background 
+    </div>
+    <div class="background2">
+    </div>
+    <div class="lettertitle">
+      <h1>AMAZING QUALITY IN <br />EDUCATION</h1>
+    </div>
+    <div class="letters">
+      Suitable class sizes and exceptional, qualified teachers allow us to offer a comfortable and inclusive educational environment, while ensuring each student receives the individualized attention and support they need.
+    </div>
+  </section>
+  <section class="eventsec">
+    <h1>Events</h1>
+  </section>
+  <section class="event2">
+    <div class="un">
+      <h1>INTRAMURALS <br /><p>Thur, Aug 21| Goa SCIENCE HIGH SCHOOL</p></h1>
+      <h6 class="c6"><a href="events.html">Learn More</a></h6>
+    </div>
+    <div class="Teacherdaypic">
+    </div>
+    <div class="teacherday">
+      <h1>TEACHERS DAY <br /><p>Tue, Oct 7| Goa Science High School</p></h1>
+      <h6 class="b6"><a href="events.html">Learn More</a></h6>
+    </div>
+    <div class="scimathpic">
+    </div>
+    <div class="scimath">
+      <h1>SCIMATH <br 
+/><p>Thurs, Oct 2|Goa Science High School</p></h1>
+      <h6 class="a6"><a href="events.html">Learn More</a></h6>
+    </div>
+  </section>
+  <section class="visit">VISIT US!
+  </section>
+  
+  <footer class=bottom>
+    &copy; 2025 by Dyranz Jake O. Pan. Proudly created by SCPK HTML EDITOR
+  </footer>
+<footer class="bottomapply">
+  <a href="enroll.html">ENROLL NOW!</a>
+</footer>
+<footer class="bottomimage">
+  <div class="pic">
+    y
+  </div>
+  <div class="colorbottom">
+    Tagongtong, Goa , Camarines Sur <br />Email: 304555@deped.com.ph <br />09120213248/ 09983568410
+  </div>
+</footer>
+
+<script>
+  function setupInPageSearch() {
+    const searchInput = document.getElementById('inPageSearch');
+    // Define all sections containing major content
+    const searchableSections = document.querySelectorAll('.tion, .seca, .eventsec, .event2, .visit'); 
+
+    // Function to perform the search
+    const performSearch = () => {
+      const query = searchInput.value.toLowerCase().trim();
+      
+      if (query.length === 0) {
+        // Stop if the query is empty
+        return; 
+      }
+
+      let found = false;
+      // Check all searchable sections for a match
+      for (const section of searchableSections) {
+        const textContent = section.textContent.toLowerCase();
+        
+        if (textContent.includes(query)) {
+          // Found a match in this section. Scroll to it.
+          section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          
+          // Add a temporary visual indicator (red border flash)
+          section.style.outline = '3px solid red';
+          setTimeout(() => {
+            section.style.outline = 'none';
+          }, 1500);
+
+          found = true;
+          break; // Stop after finding the first match
+        }
+      }
+      
+      if (!found) {
+        // Notify user if no match is found (using console for non-intrusive notification)
+        console.log("No match found for: " + query);
+      }
+    };
+
+    // Attach listener for 'Enter' key press to trigger the search
+    searchInput.addEventListener('keyup', (event) => {
+      // Key code 13 is the Enter key
+      if (event.key === 'Enter') {
+        performSearch();
+      }
+    });
+  }
+
+  // Ensure the search setup runs after the DOM is fully loaded
+  window.onload = setupInPageSearch; 
+</script>
+</body>
+</html>
